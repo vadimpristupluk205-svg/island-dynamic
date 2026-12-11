@@ -1,0 +1,24 @@
+name: IslandSimulator
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  IslandSimulator:
+    type: application
+    platform: iOS
+    sources:
+      - path: DynamicIslandIOS/DynamicIslandIOS/DynamicIslandIOSApp.swift
+    resources:
+      - path: DynamicIslandIOS/DynamicIslandIOS/index.html
+    info:
+      path: DynamicIslandIOS/DynamicIslandIOS/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.islandsimulator
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
+        DEVELOPMENT_TEAM: ""
+        TARGETED_DEVICE_FAMILY: "1"
